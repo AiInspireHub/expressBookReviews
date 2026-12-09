@@ -1,0 +1,16 @@
+Task: getbooksbytitle
+
+Command:
+curl -s "http://localhost:5000/title/Pride%20and%20Prejudice"
+
+Expected output (after starting the Express server):
+
+{
+  "8": {
+    "author": "Jane Austen",
+    "title": "Pride and Prejudice",
+    "reviews": {}
+  }
+}
+
+The title search matches the complete title without case sensitivity. The space characters in the title are URL-encoded as %20 in the cURL request. Run the command against the running server to capture and verify the actual terminal output before submitting.
