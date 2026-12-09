@@ -1,0 +1,16 @@
+Task: getbooksbyISBN
+
+Command:
+curl -s http://localhost:5000/isbn/1
+
+Expected output (after starting the Express server):
+
+{
+  "1": {
+    "author": "Chinua Achebe",
+    "title": "Things Fall Apart",
+    "reviews": {}
+  }
+}
+
+The ISBN route looks up the requested ISBN key in booksdb.js. In this starter database, the available keys are 1 through 10. Run the command against the running server to capture and verify the actual terminal output before submitting.
